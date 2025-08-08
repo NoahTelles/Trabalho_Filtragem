@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "nome": "Deltarune",
+        "descricao": "Deltarune",
+        "preco": 80.00,
+        "imagem": "p1.png"
+    },
+    {
+        "id": 2,
+        "nome": "Dredge",
+        "descricao": "Dredge",
+        "preco": 50.00,
+        "imagem": "p2.png"
+    },
+    {
+        "id": 3,
+        "nome": "Hollow Knight",
+        "descricao": "Hollow Knight",
+        "preco": 85.00,
+        "imagem": "p3.png"
+    },
+    {
+        "id": 4,
+        "nome": "Stardew Valley",
+        "descricao": "Stardew Valley",
+        "preco": 50.00,
+        "imagem": "p4.png"
+    },
+    {
+        "id": 5,
+        "nome": "Little Nightmares",
+        "descricao": "Little Nightmares",
+        "preco": 85.00,
+        "imagem": "p5.png"
+    }
+]
+    
